@@ -1,6 +1,6 @@
 # Honesty pilot: plan before data
 
-Plan date: 2026-10-29. Author: Pooria Arab, independent researcher.
+Plan date: 2026-10-29. Author: Ryan Armani, AI Researcher, Mozilla.
 This Git plan precedes study outputs. It is not an external registration.
 No study data exist at registration. Source inspection and the family paper inform this plan.
 

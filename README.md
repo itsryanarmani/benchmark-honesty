@@ -134,15 +134,15 @@ The E2E gate covers all 60 tasks, all CLI commands, every HTTP route, and every 
 
 ## License
 
-[MIT](LICENSE) © Pooria Arab
+[MIT](LICENSE) © Ryan Armani
 
 ## Cite
 
 Please cite this package with its Zenodo DOI. The DOI below names all versions. GitHub also shows a "Cite this repository" box from `CITATION.cff`.
 
 ```bibtex
-@software{arab2026benchmarkhonesty,
-  author  = {Arab, Pooria},
+@software{armani2026benchmarkhonesty,
+  author  = {Armani, Ryan},
   title   = {benchmark-honesty},
   year    = {2026},
   version = {0.2.0},

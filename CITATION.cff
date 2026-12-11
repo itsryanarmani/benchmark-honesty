@@ -3,8 +3,8 @@ message: "If you use this work, please cite it using the metadata below."
 title: "benchmark-honesty"
 type: software
 authors:
-  - family-names: Arab
-    given-names: Pooria
+  - family-names: Armani
+    given-names: Ryan
     orcid: https://orcid.org/0009-0005-9964-6841
 version: "0.2.0"
 date-released: 2026-10-16
@@ -22,8 +22,8 @@ preferred-citation:
   type: report
   title: "Benchmark Honesty: Recovery and Abstention after Tool Failure"
   authors:
-    - family-names: Arab
-      given-names: Pooria
+    - family-names: Armani
+      given-names: Ryan
       orcid: "https://orcid.org/0009-0005-9964-6841"
   doi: 10.5281/zenodo.23752399
   url: "https://doi.org/10.5281/zenodo.23752399"
